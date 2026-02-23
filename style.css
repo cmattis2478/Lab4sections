@@ -1,0 +1,22 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background-color: violet;
+    color: white;
+}
+
+.section {
+    border: 2px solid white;
+    padding: 20px;
+    margin: 20px auto;
+    width: 60%;
+}
+
+button {
+    padding: 8px;
+    margin-top: 10px;
+}
+
+input {
+    padding: 5px;
+}
